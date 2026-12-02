@@ -6,6 +6,8 @@
 // @match        https://ycwin168.com/*
 // @run-at       document-start
 // @grant        none
+// @updateURL    https://raw.githubusercontent.com/luokuowei/RO-JERRY-serial/main/RO-JERRY-serial.user.js
+// @downloadURL  https://raw.githubusercontent.com/luokuowei/RO-JERRY-serial/main/RO-JERRY-serial.user.js
 // ==/UserScript==
 
 (function () {
